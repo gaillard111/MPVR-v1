@@ -1,0 +1,8 @@
+node,mode,power_mw,baseline_mw,reduction_pct
+pi-1,normal,245,422,42.0
+pi-2,normal,251,430,41.6
+pi-3,normal,239,415,42.4
+pi-4,degraded,220,420,47.6
+pi-5,degraded,225,428,47.4
+average,normal,245,422,42.0
+average,degraded,222,424,47.6
